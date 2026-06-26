@@ -1,0 +1,6 @@
+{
+  "name": "CampusSync",
+  "description": "A safety and quick alert platform for colleges and universities, ensuring a safer campus community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
